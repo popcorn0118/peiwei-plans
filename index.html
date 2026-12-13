@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>北一陳偉官網兩種方案</title>
+<meta name="claude:search" content="給客戶看的一頁式方案說明，比較網站改版的兩種合作方式：照客戶提供的規劃修改網站，或做整體 SEO 由 SEO 窗口健檢與規劃。中段用對照表把架構圖上的每個項目分到兩個方案，下方列出選方案 1 需要提供的資料與不保證事項。綠色色帶與白底，類似服務方案比較表或範圍說明書。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#07130d);
+--ink:light-dark(#0b0b10,#eef5f0);
+--soft:light-dark(#4a4f57,#a9b8ae);
+--line:light-dark(#dfe3e1,#1f3328);
+--g:#00a862;
+--gink:light-dark(#00804a,#3fd893);
+--mist:light-dark(#eafaf2,#0d2419);
+--alt:light-dark(#f4f4f6,#141a17);
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1080px;margin:0 auto}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.15;margin:0 0 6px;font-weight:900}
+h2{font-size:clamp(21px,2.4vw,26px);line-height:1.3;margin:0 0 8px;font-weight:700}
+h3{font-size:19px;margin:0 0 6px;line-height:1.35}
+p{margin:0 0 10px}
+ul{margin:0;padding-left:1.2em}
+li{margin:4px 0}
+.lead{color:var(--soft);margin-bottom:20px}
+.top{background:var(--g);color:#fff}
+.top .sub{opacity:.9;margin-bottom:24px}
+.plans{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.plan{background:#fff;color:#0b0b10;border-radius:16px;padding:22px 24px}
+.plan .no{font:700 15px "Space Grotesk","Noto Sans TC",sans-serif;color:#00804a;margin-bottom:2px}
+.plan h3{font-size:22px;margin-bottom:10px}
+.plan dl{margin:0;display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:6px 10px;font-size:15px}
+.plan dt{color:#4a4f57}
+.plan dd{margin:0;font-weight:500}
+.plan .warn{margin-top:14px;padding-top:12px;border-top:1px solid #dfe3e1;font-size:15px;color:#4a4f57}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:12px 16px;text-align:left;vertical-align:top;border-top:1px solid var(--line)}
+thead th{border-top:0;font-size:14px;color:var(--soft);font-weight:500;background:var(--alt)}
+thead th.p1{color:var(--gink);background:var(--mist)}
+td.p1{background:var(--mist)}
+tbody th{font-weight:700;width:24%}
+td.x{color:var(--soft)}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:99px;margin-bottom:4px}
+.t1{background:var(--g);color:#fff}
+.t2{background:var(--ink);color:var(--bg)}
+.need{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px 28px;list-style:none;padding:0;margin-top:16px}
+.need li{padding:12px 0 12px 34px;border-bottom:1px solid var(--line);position:relative;margin:0}
+.need li::before{content:"";position:absolute;left:0;top:15px;width:20px;height:20px;border:2px solid var(--g);border-radius:5px}
+.need li b{display:block}
+.need li span{color:var(--soft);font-size:15px}
+.dark{background:var(--ink);color:var(--bg)}
+.dark ul{opacity:.9}
+@media(max-width:720px){
+ .plans{grid-template-columns:1fr}
+ table{font-size:14px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}
+ .stack th,.stack td{border:0;padding:4px 16px}
+ .stack tbody th{width:auto}
+ .stack td{display:flow-root;padding-inline-start:7.5em}
+ .stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7em;color:var(--soft);font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<section class="band top">
+ <div class="in">
+  <h1>北一陳偉官網需求</h1>
+  <p class="sub">依您提供的 SEO＆AI 搜尋架構圖整理　2026-12-13</p>
+  <div class="plans">
+   <div class="plan">
+    <div class="no">方案 1</div>
+    <h3>照您的規劃修改網站</h3>
+    <dl>
+     <dt>窗口</dt><dd>網頁設計師</dd>
+     <dt>誰規劃</dt><dd>貴單位提供詳細規劃</dd>
+     <dt>我們做</dt><dd>依規劃完成網站修改與上架</dd>
+     <dt>網站健檢</dt><dd>不包含</dd>
+     <dt>關鍵字、文案</dt><dd>不包含，由貴單位提供</dd>
+    </dl>
+    <p class="warn">網站會依規劃改好，但不包含分析網站問題，也不保證修改後的排名、流量或詢問數。</p>
+   </div>
+   <div class="plan">
+    <div class="no">方案 2</div>
+    <h3>整體 SEO 服務</h3>
+    <dl>
+     <dt>窗口</dt><dd>SEO 顧問</dd>
+     <dt>誰規劃</dt><dd>SEO 顧問與貴單位討論</dd>
+     <dt>流程</dt><dd>先做全站健檢，規劃要改什麼，網站照規劃修改，之後持續做關鍵字與文章</dd>
+     <dt>網站健檢</dt><dd>包含</dd>
+     <dt>服務期間</dt><dd>以合約期間計，內容請洽業務</dd>
+    </dl>
+    <p class="warn">適合想要由專人分析、規劃並追蹤成效的情況。</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="in">
+  <h2>架構圖上的每一項，分別屬於哪個方案</h2>
+  <p class="lead">綠色欄是方案 1 可以做的部分；右欄是要有 SEO 規劃才會做的部分，屬於方案 2。</p>
+  <div class="tw">
+   <table class="stack">
+    <thead><tr><th>項目</th><th class="p1">方案 1：照規劃修改</th><th>方案 2 才有的部分</th></tr></thead>
+    <tbody id="rows"></tbody>
+   </table>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="in">
+  <h2>選方案 1，需要先提供這些資料</h2>
+  <p class="lead">資料到齊後才能評估工作量；沒有提供的部分，會照網站現有內容搬到新架構，不另外撰寫文案或安排關鍵字。</p>
+  <ul class="need">
+   <li><b>支柱頁內容</b><span>每一頁的文字、圖片，要安排的關鍵字也請一併寫好</span></li>
+   <li><b>頁面與文章對應表</b><span>既有頁面、文章各歸到哪個支柱頁</span></li>
+   <li><b>首頁做法</b><span>重新設計，或在現有版型上調整，以及要放的內容</span></li>
+   <li><b>名師資料</b><span>姓名、經歷、照片</span></li>
+   <li><b>llms.txt 內容</b><span>要放進檔案的文字</span></li>
+   <li><b>表單與試題查詢頁</b><span>表單要留哪 4 個欄位、查詢頁要補哪些內容</span></li>
+  </ul>
+ </div>
+</section>
+
+<section class="band dark">
+ <div class="in">
+  <h2>方案 1 不包含、也無法保證的項目</h2>
+  <ul>
+   <li>網站健檢與問題分析</li>
+   <li>關鍵字研究、文案撰寫與文章改寫</li>
+   <li>Google 排名、流量、AI 搜尋曝光與詢問數等成效</li>
+  </ul>
+ </div>
+</section>
+
+<script>
+{
+const R=[
+ ["網站健檢","—","SEO 顧問全站檢查，找出要改的地方，再規劃修改內容"],
+ ["外掛、WordPress、主題更新","先在測試站更新並修好版型，確認後再更新正式站","—"],
+ ["首頁整頁調整、主選單","依提供的版面與內容調整首頁，重整主選單","依健檢結果決定首頁要導流到哪些頁面"],
+ ["新增 4～5 個支柱頁","建立頁面、設定網址，放上提供的內容","決定支柱主題與主攻關鍵字，撰寫頁面內容"],
+ ["既有頁面重新分類","依對應表歸類、加上內部連結，舊網址設定轉址","規劃每個頁面該歸到哪個支柱頁"],
+ ["名師頁與 Person Schema","建立名師頁，加上結構化資料","—"],
+ ["llms.txt","把提供的內容放到網站根目錄","撰寫內容"],
+ ["部落格文章、文內埋關鍵字","上架提供的文章與連結","關鍵字研究、新文章撰寫、舊文章改寫，安排回連支柱頁的關鍵字"],
+ ["歷屆試題查詢頁、4 欄位諮詢表單","依需求調整頁面與表單","—"],
+ ["YouTube、FB、LINE@ 統一貼網址","不在網站修改範圍","規劃各平台要貼的網址，由貴單位在自己的帳號執行"],
+ ["排名與成效追蹤","不包含，也不保證","持續追蹤並調整"]
+];
+const e=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('rows').innerHTML=R.map(r=>`<tr><th>${e(r[0])}</th><td class="p1${r[1]==='—'?' x':''}" data-l="方案 1">${e(r[1])}</td><td class="${r[2]==='—'?'x':''}" data-l="方案 2 才有">${e(r[2])}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
